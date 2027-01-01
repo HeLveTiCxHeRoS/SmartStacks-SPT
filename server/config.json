@@ -1,0 +1,434 @@
+{
+  "Enabled": true,
+  "DebugLogging": false,
+  "GlobalMultiplier": 1.0,
+  "Categories": [
+    {
+      "Name": "Building materials",
+      "Enabled": true,
+      "Items": [
+        {
+          "TemplateId": "57347c77245977448d35f6e2",
+          "Name": "Screw nuts",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "57347c5b245977448d35f6e1",
+          "Name": "Bolts",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "59e35ef086f7741777737012",
+          "Name": "Pack of screws",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "590c31c586f774245e3141b2",
+          "Name": "Pack of nails",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5734795124597738002c6176",
+          "Name": "Insulating tape",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "57347c1124597737fb1379e3",
+          "Name": "Duct tape",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5e2af29386f7746d4159f077",
+          "Name": "KEKTAPE duct tape",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "61bf7b6302b3924be92fa8c3",
+          "Name": "Metal spare parts",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "59e366c186f7741778269d85",
+          "Name": "Piece of plexiglass",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "5d1b39a386f774252339976f",
+          "Name": "Silicone tube",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5e2af4d286f7746d4159f07a",
+          "Name": "Aramid fiber fabric",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5e2af41e86f774755a234b67",
+          "Name": "Cordura polyamide fabric",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5e2af47786f7746d404f3aaa",
+          "Name": "Fleece fabric",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5e2af4a786f7746d3f3c3400",
+          "Name": "Ripstop fabric",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5e2af22086f7746d3f3c33fa",
+          "Name": "Tube of Poxeram cold welding",
+          "Enabled": true,
+          "StackSize": 5
+        }
+      ]
+    },
+    {
+      "Name": "Electronics",
+      "Enabled": true,
+      "Items": [
+        {
+          "TemplateId": "5672cb124bdc2d1a0f8b4568",
+          "Name": "AA Battery",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "5672cb304bdc2dc2088b456a",
+          "Name": "D Size battery",
+          "Enabled": true,
+          "StackSize": 4
+        },
+        {
+          "TemplateId": "5e2aedd986f7746d404f3aa4",
+          "Name": "GreenBat lithium battery",
+          "Enabled": true,
+          "StackSize": 4
+        },
+        {
+          "TemplateId": "590a3c0a86f774385a33c450",
+          "Name": "Spark plug",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "5c06782b86f77426df5407d2",
+          "Name": "Capacitors",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "57347baf24597738002c6178",
+          "Name": "RAM stick",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "573477e124597737dd42e191",
+          "Name": "PC CPU",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "590a391c86f774385a33c404",
+          "Name": "Magnet",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "5c06779c86f77426e00dd782",
+          "Name": "Bundle of wires",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "6389c70ca33d8c4cdf4932c6",
+          "Name": "Electronic components",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "57347cd0245977445a2d6ff1",
+          "Name": "T-Shaped plug",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "5909e99886f7740c983b9984",
+          "Name": "USB Adapter",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "590a3b0486f7743954552bdb",
+          "Name": "Printed circuit board",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "590a358486f77429692b2790",
+          "Name": "Rechargeable battery",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "6389c7750ef44505c87f5996",
+          "Name": "Microcontroller board",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "5d1b313086f77425227d1678",
+          "Name": "Phase control relay",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "5734779624597737e04bf329",
+          "Name": "CPU fan",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "590c37d286f77443be3d7827",
+          "Name": "SAS drive",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5af0561e86f7745f5f3ad6ac",
+          "Name": "Portable Powerbank",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5d1b392c86f77425243e98fe",
+          "Name": "Light bulb",
+          "Enabled": true,
+          "StackSize": 3
+        }
+      ]
+    },
+    {
+      "Name": "Valuables",
+      "Enabled": true,
+      "Items": [
+        {
+          "TemplateId": "5734758f24597738025ee253",
+          "Name": "Golden neck chain",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "573474f924597738002c6174",
+          "Name": "Chainlet",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "5d235a5986f77443f6329bc6",
+          "Name": "Gold skull ring",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "59faff1d86f7746c51718c9c",
+          "Name": "Physical Bitcoin",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "590c621186f774138d11ea29",
+          "Name": "Secure Flash drive",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "590c392f86f77444754deb29",
+          "Name": "SSD drive",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5f745ee30acaeb0d490d8c5b",
+          "Name": "Veritas guitar pick",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "5bc9bdb8d4351e003562b8a1",
+          "Name": "Silver Badge",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "6656560053eaaa7a23349c86",
+          "Name": "Lega Medal",
+          "Enabled": true,
+          "StackSize": 3
+        }
+      ]
+    },
+    {
+      "Name": "Everyday items",
+      "Enabled": true,
+      "Items": [
+        {
+          "TemplateId": "573476d324597737da2adc13",
+          "Name": "Malboro Cigarettes",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "573475fb24597737fb1379e1",
+          "Name": "Apollo Soyuz cigarettes",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "5734770f24597738025ee254",
+          "Name": "Strike Cigarettes",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "573476f124597737e04bf328",
+          "Name": "Wilston cigarettes",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "56742c284bdc2d98058b456d",
+          "Name": "Crickent lighter",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "5e2af37686f774755a234b65",
+          "Name": "SurvL Survivor Lighter",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "56742c2e4bdc2d95058b456d",
+          "Name": "Zibbo lighter",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "57347b8b24597737dd42e192",
+          "Name": "Classic matches",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "5e2af2bc86f7746d3f3c33fc",
+          "Name": "Hunting matches",
+          "Enabled": true,
+          "StackSize": 10
+        },
+        {
+          "TemplateId": "5c13cd2486f774072c757944",
+          "Name": "Soap",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "57347c93245977448d35f6e3",
+          "Name": "Toothpaste",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5d4041f086f7743cac3f22a7",
+          "Name": "Ortodontox toothpaste",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5d1b3f2d86f774253763b735",
+          "Name": "Disposable syringe",
+          "Enabled": true,
+          "StackSize": 5
+        },
+        {
+          "TemplateId": "61bf83814088ec1a363d7097",
+          "Name": "Sewing kit",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5c13cef886f774072e618e82",
+          "Name": "Toilet paper",
+          "Enabled": true,
+          "StackSize": 4
+        },
+        {
+          "TemplateId": "590c5bbd86f774785762df04",
+          "Name": "WD-40 (100ml)",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "590a373286f774287540368b",
+          "Name": "Dry fuel",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "590c2d8786f774245b1f03f3",
+          "Name": "Screwdriver",
+          "Enabled": true,
+          "StackSize": 3
+        }
+      ]
+    },
+    {
+      "Name": "Medical supplies",
+      "Enabled": true,
+      "Items": [
+        {
+          "TemplateId": "59e3606886f77417674759a5",
+          "Name": "Bottle of saline solution",
+          "Enabled": true,
+          "StackSize": 2
+        },
+        {
+          "TemplateId": "59e361e886f774176c10a2a5",
+          "Name": "Bottle of hydrogen peroxide",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "5b4335ba86f7744d2837a264",
+          "Name": "Medical bloodset",
+          "Enabled": true,
+          "StackSize": 3
+        },
+        {
+          "TemplateId": "619cc01e0a7c3a1a2731940c",
+          "Name": "Medical tools",
+          "Enabled": true,
+          "StackSize": 2
+        }
+      ]
+    }
+  ],
+  "CustomItems": []
+}
